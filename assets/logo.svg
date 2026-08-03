@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00d2ff" />
+      <stop offset="100%" stop-color="#8a2be2" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <!-- Left Bracket < -->
+  <path d="M35 35 L15 60 L35 85" fill="none" stroke="url(#logo-grad)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Right Bracket > -->
+  <path d="M85 35 L105 60 L85 85" fill="none" stroke="url(#logo-grad)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Central Glowing Diamond Core -->
+  <polygon points="60,40 78,60 60,80 42,60" fill="url(#logo-grad)" filter="url(#glow)" />
+  <!-- Floating connections -->
+  <line x1="35" y1="60" x2="45" y2="60" stroke="#e6f1ff" stroke-width="4" stroke-linecap="round" stroke-opacity="0.5" />
+  <line x1="75" y1="60" x2="85" y2="60" stroke="#e6f1ff" stroke-width="4" stroke-linecap="round" stroke-opacity="0.5" />
+</svg>

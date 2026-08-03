@@ -1,0 +1,1865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ENDZ — Learn. Build. Innovate. | Technology Training & Software Solutions</title>
+  <meta name="description" content="ENDZ is a technology training center and software solutions agency. Empowering learners with practical skills and helping businesses build digital products.">
+  
+  <link rel="icon" href="favicon_placeholder_1785754897131.png" type="image/png">
+<!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Snapserve Lead Capture Widget -->
+  <script src="https://app.snapserve.ai/api/widget/lead-capture.js" data-token="YOUR_TOKEN"></script>
+</head>
+<body>
+
+  <!-- SVG Sprite Loader -->
+  <div id="svg-sprite-container" style="display: none;">
+    <svg xmlns="http://www.w3.org/2000/svg">
+      <!-- Icon: Code -->
+      <g id="icon-code" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="16 18 22 12 16 6" />
+        <polyline points="8 6 2 12 8 18" />
+      </g>
+
+      <!-- Icon: Brain (AI/ML) -->
+      <g id="icon-brain" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.44 2.5 2.5 0 0 1 0-3.12 3 3 0 0 1 0-4.88 2.5 2.5 0 0 1 0-3.12A2.5 2.5 0 0 1 9.5 2Z" />
+        <path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.44 2.5 2.5 0 0 0 0-3.12 3 3 0 0 0 0-4.88 2.5 2.5 0 0 0 0-3.12A2.5 2.5 0 0 0 14.5 2Z" />
+      </g>
+
+      <!-- Icon: Chart (Data Science) -->
+      <g id="icon-chart" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="20" x2="18" y2="10" />
+        <line x1="12" y1="20" x2="12" y2="4" />
+        <line x1="6" y1="20" x2="6" y2="14" />
+      </g>
+
+      <!-- Icon: Globe (Web Dev) -->
+      <g id="icon-globe" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10" />
+        <line x1="2" y1="12" x2="22" y2="12" />
+        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+      </g>
+
+      <!-- Icon: Phone (Mobile Dev) -->
+      <g id="icon-phone" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+        <line x1="12" y1="18" x2="12.01" y2="18" />
+      </g>
+
+      <!-- Icon: Shield (Cyber Security) -->
+      <g id="icon-shield" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+      </g>
+
+      <!-- Icon: Clock (Duration) -->
+      <g id="icon-clock" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10" />
+        <polyline points="12 6 12 12 16 14" />
+      </g>
+
+      <!-- Icon: Trending Up (Level) -->
+      <g id="icon-level" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
+        <polyline points="17 6 23 6 23 12" />
+      </g>
+
+      <!-- Icon: Users (Mode) -->
+      <g id="icon-mode" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+        <circle cx="9" cy="7" r="4" />
+        <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+        <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+      </g>
+
+      <!-- Icon: Check -->
+      <g id="icon-check" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="20 6 9 17 4 12" />
+      </g>
+
+      <!-- Icon: Chevron Down -->
+      <g id="icon-chevron" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="6 9 12 15 18 9" />
+      </g>
+
+      <!-- Icon: Mail -->
+      <g id="icon-mail" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+        <polyline points="22,6 12,13 2,6" />
+      </g>
+
+      <!-- Icon: Phone Call -->
+      <g id="icon-phone-call" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+      </g>
+
+      <!-- Icon: Map Pin -->
+      <g id="icon-map-pin" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+        <circle cx="12" cy="10" r="3" />
+      </g>
+
+      <!-- Icon: Arrow Right -->
+      <g id="icon-arrow-right" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="5" y1="12" x2="19" y2="12" />
+        <polyline points="12 5 19 12 12 19" />
+      </g>
+
+      <!-- Icon: Star -->
+      <g id="icon-star" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+      </g>
+
+      <!-- Icon: WhatsApp -->
+      <g id="icon-whatsapp" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+      </g>
+
+      <!-- Icon: LinkedIn -->
+      <g id="icon-linkedin" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+        <rect x="2" y="9" width="4" height="12" />
+        <circle cx="4" cy="4" r="2" />
+      </g>
+
+      <!-- Icon: Instagram -->
+      <g id="icon-instagram" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+      </g>
+
+      <!-- Icon: YouTube -->
+      <g id="icon-youtube" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" />
+        <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor" />
+      </g>
+    </svg>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="main-header" id="header">
+    <div class="container header-container">
+      <a href="#home" class="logo" id="logo-link">
+        <div class="logo-icon-wrapper">
+          <!-- Insert custom SVG inline for seamless loading -->
+          <svg viewBox="0 0 120 120" width="32" height="32">
+            <defs>
+              <linearGradient id="nav-logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#00d2ff" />
+                <stop offset="100%" stop-color="#8a2be2" />
+              </linearGradient>
+            </defs>
+            <path d="M35 35 L15 60 L35 85" fill="none" stroke="url(#nav-logo-grad)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M85 35 L105 60 L85 85" fill="none" stroke="url(#nav-logo-grad)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+            <polygon points="60,40 78,60 60,80 42,60" fill="url(#nav-logo-grad)" />
+          </svg>
+        </div>
+        <span class="logo-text">ENDZ</span>
+      </a>
+      
+      <button class="menu-toggle" aria-label="Toggle navigation" id="menu-toggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#courses" class="nav-link">Courses</a></li>
+          <li><a href="#training" class="nav-link">Training</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#career" class="nav-link">Career</a></li>
+          <li><a href="#solutions" class="nav-link">Solutions</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-nav open-enroll-modal">Enroll Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="home">
+    <div class="hero-bg-glow"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="hero-badge reveal">
+          <span class="badge-dot"></span> Learn. Build. Innovate.
+        </div>
+        <h1 class="hero-title reveal">
+          Build Your <span class="gradient-text">Skills</span>.<br>
+          Build Your <span class="gradient-text-alt">Future</span>.
+        </h1>
+        <p class="hero-description reveal">
+          ENDZ is a technology training center helping students and professionals gain practical, industry-ready skills through hands-on learning, real-world projects, and expert guidance.
+        </p>
+        <div class="hero-buttons reveal">
+          <a href="#courses" class="btn btn-primary">Explore Courses</a>
+          <a href="#contact" class="btn btn-secondary">Contact Us</a>
+        </div>
+        <div class="hero-secondary-link reveal">
+          <a href="#solutions" class="solutions-link">
+            Our Software Solutions 
+            <svg class="icon"><use href="#icon-arrow-right"></use></svg>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Interactive Hero Visual -->
+      <div class="hero-visual reveal">
+        <div class="terminal-window">
+          <div class="terminal-header">
+            <div class="terminal-buttons">
+              <span class="t-btn close"></span>
+              <span class="t-btn minimize"></span>
+              <span class="t-btn maximize"></span>
+            </div>
+            <div class="terminal-title">endz-learning-terminal.js</div>
+          </div>
+          <div class="terminal-body">
+            <div class="terminal-line"><span class="t-keyword">const</span> <span class="t-variable">endz</span> = <span class="t-keyword">require</span>(<span class="t-string">'@endz/core'</span>);</div>
+            <div class="terminal-line"><span class="t-keyword">const</span> <span class="t-variable">learner</span> = <span class="t-variable">endz</span>.<span class="t-function">getCurrentUser</span>();</div>
+            <div class="terminal-line">&nbsp;</div>
+            <div class="terminal-line"><span class="t-comment">// Training & Skills Development Roadmap</span></div>
+            <div class="terminal-line"><span class="t-variable">learner</span>.<span class="t-function">learn</span>({</div>
+            <div class="terminal-line">&nbsp;&nbsp;concepts: [<span class="t-string">'Coding'</span>, <span class="t-string">'AI/ML'</span>, <span class="t-string">'DataScience'</span>, <span class="t-string">'WebDev'</span>, <span class="t-string">'MobileApps'</span>],</div>
+            <div class="terminal-line">&nbsp;&nbsp;mode: <span class="t-string">'Practical Hands-on'</span>,</div>
+            <div class="terminal-line">&nbsp;&nbsp;mentorship: <span class="t-string">'Expert Guided'</span></div>
+            <div class="terminal-line">});</div>
+            <div class="terminal-line">&nbsp;</div>
+            <div class="terminal-line"><span class="t-variable">learner</span>.<span class="t-function">build</span>(<span class="t-string">'RealWorldProjects'</span>);</div>
+            <div class="terminal-line">&nbsp;</div>
+            <div class="terminal-line"><span class="t-comment">// Output stream</span></div>
+            <div class="terminal-output" id="terminal-typing-area"></div>
+            <div class="terminal-cursor"></div>
+          </div>
+        </div>
+        <div class="floating-tech-card stack-1">
+          <svg class="icon tech-badge-icon"><use href="#icon-brain"></use></svg>
+          <div class="card-info">
+            <h4>AI/ML Module</h4>
+            <p>Neural Networks & NLP</p>
+          </div>
+        </div>
+        <div class="floating-tech-card stack-2">
+          <svg class="icon tech-badge-icon"><use href="#icon-code"></use></svg>
+          <div class="card-info">
+            <h4>Web/Mobile</h4>
+            <p>React & Flutter Apps</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trusted / Technology stacks grid -->
+  <section class="tech-stack-section">
+    <div class="container">
+      <p class="tech-stack-title text-center">LEARN LEADING INDUSTRY TECHNOLOGIES</p>
+      <div class="tech-grid">
+        <div class="tech-item"><span class="tech-logo">Python</span></div>
+        <div class="tech-item"><span class="tech-logo">React</span></div>
+        <div class="tech-item"><span class="tech-logo">TensorFlow</span></div>
+        <div class="tech-item"><span class="tech-logo">Node.js</span></div>
+        <div class="tech-item"><span class="tech-logo">Flutter</span></div>
+        <div class="tech-item"><span class="tech-logo">SQL / Postgres</span></div>
+        <div class="tech-item"><span class="tech-logo">AWS</span></div>
+        <div class="tech-item"><span class="tech-logo">Docker</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section section-padding" id="about">
+    <div class="container grid-2">
+      <div class="about-visual reveal">
+        <div class="visual-wrapper">
+          <!-- Geometric glass overlay and tech pattern -->
+          <div class="glass-box">
+            <div class="stat-item">
+              <span class="stat-number">92%</span>
+              <span class="stat-label">Practical Exercises</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">15+</span>
+              <span class="stat-label">Real Projects Done</span>
+            </div>
+          </div>
+          <div class="visual-background-pattern"></div>
+        </div>
+      </div>
+      
+      <div class="about-content">
+        <span class="section-tag">About ENDZ</span>
+        <h2 class="section-title">Where Learning Meets Technology</h2>
+        <p class="section-desc">
+          At ENDZ, we believe technology skills are best developed by building real things. Our training programs combine core concepts, practical exercises, hands-on projects, and industry-oriented learning to help learners become confident in applying their knowledge. We bridge the gap between academic theory and the practical skills demanded by modern software teams.
+        </p>
+        
+        <div class="highlights-grid">
+          <div class="highlight-card">
+            <div class="icon-circle shadow-blue"><svg class="icon"><use href="#icon-code"></use></svg></div>
+            <h3>Practical Learning</h3>
+            <p>Skip the slide decks. Write code and build working modules from day one.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="icon-circle shadow-purple"><svg class="icon"><use href="#icon-level"></use></svg></div>
+            <h3>Industry-Oriented</h3>
+            <p>Curriculums aligned to real job demands and trending technologies.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="icon-circle shadow-blue"><svg class="icon"><use href="#icon-brain"></use></svg></div>
+            <h3>Hands-On Projects</h3>
+            <p>Every course features multiple portfolio-worthy software applications.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="icon-circle shadow-purple"><svg class="icon"><use href="#icon-mode"></use></svg></div>
+            <h3>Expert Mentorship</h3>
+            <p>Learn directly from active software developers and AI practitioners.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="icon-circle shadow-blue"><svg class="icon"><use href="#icon-shield"></use></svg></div>
+            <h3>Career-Focused</h3>
+            <p>Placement assistance, resume checks, and coding interview guidance.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="icon-circle shadow-purple"><svg class="icon"><use href="#icon-globe"></use></svg></div>
+            <h3>Real-World App</h3>
+            <p>Train using modern workflows: Git, Pull Requests, APIs, and cloud deployments.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section class="courses-section section-padding" id="courses">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Interactive Curriculum</span>
+        <h2 class="section-title">Explore Our Core Technology Courses</h2>
+        <p class="section-desc centered">
+          Join our focused training paths led by professional developers. Choose your specialization and learn by doing.
+        </p>
+      </div>
+
+      <!-- Course Category Tabs -->
+      <div class="course-tabs-wrapper">
+        <div class="course-tabs" id="course-tab-container">
+          <button class="tab-btn active" data-category="all">All Specialties</button>
+          <button class="tab-btn" data-category="programming">Programming</button>
+          <button class="tab-btn" data-category="ai-ml">AI & ML</button>
+          <button class="tab-btn" data-category="data-analytics">Data & Analytics</button>
+          <button class="tab-btn" data-category="web-dev">Web Development</button>
+          <button class="tab-btn" data-category="mobile-dev">Mobile Development</button>
+          <button class="tab-btn" data-category="cyber-security">Cyber Security</button>
+        </div>
+      </div>
+
+      <!-- Course Cards Container -->
+      <div class="courses-grid" id="courses-grid">
+        <!-- Courses will be loaded dynamically or pre-rendered. Pre-rendering ensures SEO and fast loading while JS handles filters. -->
+        
+        <!-- Category: Programming -->
+        <div class="course-card" data-categories="programming">
+          <div class="course-header shadow-blue">
+            <svg class="icon course-cat-icon"><use href="#icon-code"></use></svg>
+            <span class="course-badge">Programming</span>
+          </div>
+          <div class="course-body">
+            <h3>Python Mastery</h3>
+            <p>Master Python fundamentals, object-oriented concepts, script writing, and functional programming libraries.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 8 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Beginner</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Hybrid</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Python Mastery">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Python Mastery">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="programming">
+          <div class="course-header shadow-blue">
+            <svg class="icon course-cat-icon"><use href="#icon-code"></use></svg>
+            <span class="course-badge">Programming</span>
+          </div>
+          <div class="course-body">
+            <h3>Java Developer Track</h3>
+            <p>Deep dive into Java backend architectures, multi-threading, collections, and build enterprise-ready console apps.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 10 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Intermediate</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Offline</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Java Developer Track">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Java Developer Track">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="programming">
+          <div class="course-header shadow-blue">
+            <svg class="icon course-cat-icon"><use href="#icon-code"></use></svg>
+            <span class="course-badge">Programming</span>
+          </div>
+          <div class="course-body">
+            <h3>C / C++ Fundamentals</h3>
+            <p>Understand memory management, pointers, and performance optimization. Ideal for systems engineering and competitive coding.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 8 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Beginner</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Hybrid</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="C / C++ Fundamentals">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="C / C++ Fundamentals">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="programming">
+          <div class="course-header shadow-blue">
+            <svg class="icon course-cat-icon"><use href="#icon-code"></use></svg>
+            <span class="course-badge">Programming</span>
+          </div>
+          <div class="course-body">
+            <h3>Programming Fundamentals</h3>
+            <p>The perfect entry point for absolute beginners. Learn logic structure, control flow, loops, and core problem solving.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 6 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Beginner</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Online</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Programming Fundamentals">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Programming Fundamentals">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="programming">
+          <div class="course-header shadow-blue">
+            <svg class="icon course-cat-icon"><use href="#icon-code"></use></svg>
+            <span class="course-badge">Programming</span>
+          </div>
+          <div class="course-body">
+            <h3>Data Structures & Algorithms</h3>
+            <p>Optimize complexity. Master trees, graphs, sorting, searching, dynamic programming, and ace technical coding rounds.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 12 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Advanced</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Hybrid</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Data Structures & Algorithms">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Data Structures & Algorithms">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: AI & ML -->
+        <div class="course-card" data-categories="ai-ml">
+          <div class="course-header shadow-purple">
+            <svg class="icon course-cat-icon"><use href="#icon-brain"></use></svg>
+            <span class="course-badge">AI & ML</span>
+          </div>
+          <div class="course-body">
+            <h3>Artificial Intelligence Foundations</h3>
+            <p>Introduction to symbolic AI, search algorithms, state representation, and basic heuristics modeling.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 8 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Beginner</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Online</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Artificial Intelligence Foundations">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Artificial Intelligence Foundations">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="ai-ml">
+          <div class="course-header shadow-purple">
+            <svg class="icon course-cat-icon"><use href="#icon-brain"></use></svg>
+            <span class="course-badge">AI & ML</span>
+          </div>
+          <div class="course-body">
+            <h3>Machine Learning in Practice</h3>
+            <p>Build and evaluate ML models using Scikit-Learn. Covers regression, classification, clustering, and feature pipeline engineering.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 12 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Intermediate</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Hybrid</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Machine Learning in Practice">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Machine Learning in Practice">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="ai-ml">
+          <div class="course-header shadow-purple">
+            <svg class="icon course-cat-icon"><use href="#icon-brain"></use></svg>
+            <span class="course-badge">AI & ML</span>
+          </div>
+          <div class="course-body">
+            <h3>Deep Learning & Neural Networks</h3>
+            <p>Implement Multi-Layer Perceptrons, CNNs, and RNNs using PyTorch. Train networks for images, tabular data, and sequences.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 10 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Advanced</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Offline</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Deep Learning & Neural Networks">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Deep Learning & Neural Networks">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="ai-ml">
+          <div class="course-header shadow-purple">
+            <svg class="icon course-cat-icon"><use href="#icon-brain"></use></svg>
+            <span class="course-badge">AI & ML</span>
+          </div>
+          <div class="course-body">
+            <h3>Generative AI & LLMs</h3>
+            <p>Learn prompt engineering, Fine-Tuning LLMs, RAG architectures with LangChain, and embedding databases like Pinecone.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 8 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Advanced</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Hybrid</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Generative AI & LLMs">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Generative AI & LLMs">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="ai-ml">
+          <div class="course-header shadow-purple">
+            <svg class="icon course-cat-icon"><use href="#icon-brain"></use></svg>
+            <span class="course-badge">AI & ML</span>
+          </div>
+          <div class="course-body">
+            <h3>Natural Language Processing</h3>
+            <p>Build sentiment analyzers, translators, and text classifiers. Learn tokenization, word vectors, and Transformers.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 8 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Advanced</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Online</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Natural Language Processing">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Natural Language Processing">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="ai-ml">
+          <div class="course-header shadow-purple">
+            <svg class="icon course-cat-icon"><use href="#icon-brain"></use></svg>
+            <span class="course-badge">AI & ML</span>
+          </div>
+          <div class="course-body">
+            <h3>Computer Vision Systems</h3>
+            <p>Object detection, image segmentation, face recognition, and spatial processing with OpenCV and YOLO networks.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 10 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Advanced</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Offline</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Computer Vision Systems">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Computer Vision Systems">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Data & Analytics -->
+        <div class="course-card" data-categories="data-analytics">
+          <div class="course-header shadow-blue">
+            <svg class="icon course-cat-icon"><use href="#icon-chart"></use></svg>
+            <span class="course-badge">Data & Analytics</span>
+          </div>
+          <div class="course-body">
+            <h3>Data Science Path</h3>
+            <p>Master Pandas, NumPy, statistical modeling, Exploratory Data Analysis, and predictive forecasting algorithms.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 14 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Intermediate</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Hybrid</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Data Science Path">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Data Science Path">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="data-analytics">
+          <div class="course-header shadow-blue">
+            <svg class="icon course-cat-icon"><use href="#icon-chart"></use></svg>
+            <span class="course-badge">Data & Analytics</span>
+          </div>
+          <div class="course-body">
+            <h3>Data Analytics Boot Camp</h3>
+            <p>Learn target extraction, data cleaning, correlation mapping, and summarizing metrics to drive business decisions.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 10 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Beginner</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Online</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Data Analytics Boot Camp">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Data Analytics Boot Camp">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="data-analytics">
+          <div class="course-header shadow-blue">
+            <svg class="icon course-cat-icon"><use href="#icon-chart"></use></svg>
+            <span class="course-badge">Data & Analytics</span>
+          </div>
+          <div class="course-body">
+            <h3>SQL for Data Analytics</h3>
+            <p>Write complex queries, joins, aggregates, subqueries, CTEs, and optimize indices for efficient data retrieval.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 6 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Beginner</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Hybrid</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="SQL for Data Analytics">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="SQL for Data Analytics">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="data-analytics">
+          <div class="course-header shadow-blue">
+            <svg class="icon course-cat-icon"><use href="#icon-chart"></use></svg>
+            <span class="course-badge">Data & Analytics</span>
+          </div>
+          <div class="course-body">
+            <h3>Python for Data Science</h3>
+            <p>Specifically tailored for researchers and analysts. Covers Jupyter, Matplotlib, Seaborn, and basic data munging.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 8 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Beginner</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Online</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Python for Data Science">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Python for Data Science">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="data-analytics">
+          <div class="course-header shadow-blue">
+            <svg class="icon course-cat-icon"><use href="#icon-chart"></use></svg>
+            <span class="course-badge">Data & Analytics</span>
+          </div>
+          <div class="course-body">
+            <h3>Power BI Masterclass</h3>
+            <p>Design stunning interactive business dashboards, DAX queries, ETL modeling, and automated report pipelines.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 6 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Intermediate</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Offline</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Power BI Masterclass">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Power BI Masterclass">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="data-analytics">
+          <div class="course-header shadow-blue">
+            <svg class="icon course-cat-icon"><use href="#icon-chart"></use></svg>
+            <span class="course-badge">Data & Analytics</span>
+          </div>
+          <div class="course-body">
+            <h3>Data Visualization Insights</h3>
+            <p>Learn structural chart theory, styling guides, and build charts using D3.js and visual dashboard principles.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 6 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Intermediate</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Hybrid</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Data Visualization Insights">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Data Visualization Insights">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Web Development -->
+        <div class="course-card" data-categories="web-dev">
+          <div class="course-header shadow-purple">
+            <svg class="icon course-cat-icon"><use href="#icon-globe"></use></svg>
+            <span class="course-badge">Web Development</span>
+          </div>
+          <div class="course-body">
+            <h3>HTML & CSS Design</h3>
+            <p>Build responsive, pixel-perfect user layouts using Flexbox, CSS Grid, keyframes, transitions, and SEO markup.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 6 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Beginner</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Hybrid</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="HTML & CSS Design">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="HTML & CSS Design">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="web-dev">
+          <div class="course-header shadow-purple">
+            <svg class="icon course-cat-icon"><use href="#icon-globe"></use></svg>
+            <span class="course-badge">Web Development</span>
+          </div>
+          <div class="course-body">
+            <h3>Modern JavaScript</h3>
+            <p>Learn asynchronous programming, ES6 syntax, modular structure, DOM actions, fetches, and event handlers.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 8 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Intermediate</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Hybrid</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Modern JavaScript">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Modern JavaScript">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="web-dev">
+          <div class="course-header shadow-purple">
+            <svg class="icon course-cat-icon"><use href="#icon-globe"></use></svg>
+            <span class="course-badge">Web Development</span>
+          </div>
+          <div class="course-body">
+            <h3>React SPA Framework</h3>
+            <p>Build scalable single-page apps. Hook states, effects, custom routers, context APIs, and component lifecycles.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 10 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Intermediate</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Offline</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="React SPA Framework">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="React SPA Framework">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="web-dev">
+          <div class="course-header shadow-purple">
+            <svg class="icon course-cat-icon"><use href="#icon-globe"></use></svg>
+            <span class="course-badge">Web Development</span>
+          </div>
+          <div class="course-body">
+            <h3>Full Stack Development</h3>
+            <p>End-to-end integration. Connect MongoDB/Postgres database with Node.js/Express controllers and React clients.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 16 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Advanced</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Hybrid</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Full Stack Development">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Full Stack Development">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="web-dev">
+          <div class="course-header shadow-purple">
+            <svg class="icon course-cat-icon"><use href="#icon-globe"></use></svg>
+            <span class="course-badge">Web Development</span>
+          </div>
+          <div class="course-body">
+            <h3>Backend Development</h3>
+            <p>Create high-concurrency server models. Covers Node.js, Express, databases, caching with Redis, and JWT authentication.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 12 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Intermediate</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Online</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Backend Development">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Backend Development">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="web-dev">
+          <div class="course-header shadow-purple">
+            <svg class="icon course-cat-icon"><use href="#icon-globe"></use></svg>
+            <span class="course-badge">Web Development</span>
+          </div>
+          <div class="course-body">
+            <h3>API Architecture</h3>
+            <p>Design clean RESTful patterns, GraphQL endpoints, input validations, automated routing, and API testing documentation.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 8 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Advanced</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Hybrid</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="API Architecture">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="API Architecture">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Mobile Development -->
+        <div class="course-card" data-categories="mobile-dev">
+          <div class="course-header shadow-blue">
+            <svg class="icon course-cat-icon"><use href="#icon-phone"></use></svg>
+            <span class="course-badge">Mobile Development</span>
+          </div>
+          <div class="course-body">
+            <h3>Android Development</h3>
+            <p>Build native Android applications with Kotlin, Android Jetpack SDK, architectural viewmodels, and local SQLite caches.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 12 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Intermediate</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Offline</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Android Development">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Android Development">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="mobile-dev">
+          <div class="course-header shadow-blue">
+            <svg class="icon course-cat-icon"><use href="#icon-phone"></use></svg>
+            <span class="course-badge">Mobile Development</span>
+          </div>
+          <div class="course-body">
+            <h3>Flutter Cross-Platform</h3>
+            <p>Write once, deploy to iOS & Android. Master Dart, state management (Bloc/Provider), and beautiful UI renders.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 10 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Intermediate</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Hybrid</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Flutter Cross-Platform">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Flutter Cross-Platform">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="mobile-dev">
+          <div class="course-header shadow-blue">
+            <svg class="icon course-cat-icon"><use href="#icon-phone"></use></svg>
+            <span class="course-badge">Mobile Development</span>
+          </div>
+          <div class="course-body">
+            <h3>React Native Developer</h3>
+            <p>Leverage React skills to build native mobile views. Bridges JavaScript logic to native views with ease.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 10 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Intermediate</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Online</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="React Native Developer">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="React Native Developer">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="mobile-dev">
+          <div class="course-header shadow-blue">
+            <svg class="icon course-cat-icon"><use href="#icon-phone"></use></svg>
+            <span class="course-badge">Mobile Development</span>
+          </div>
+          <div class="course-body">
+            <h3>Mobile UI/UX Design</h3>
+            <p>Master Figma design layouts specifically for mobile ergonomics. Learn interactive patterns, wireframes, and design kits.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 6 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Beginner</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Hybrid</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Mobile UI/UX Design">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Mobile UI/UX Design">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="mobile-dev">
+          <div class="course-header shadow-blue">
+            <svg class="icon course-cat-icon"><use href="#icon-phone"></use></svg>
+            <span class="course-badge">Mobile Development</span>
+          </div>
+          <div class="course-body">
+            <h3>Mobile Application Dev (iOS)</h3>
+            <p>Build iOS applications using Swift and SwiftUI. Integrate state architectures and deploy to the App Store.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 12 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Advanced</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Offline</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="iOS Development">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="iOS Development">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Cyber Security -->
+        <div class="course-card" data-categories="cyber-security">
+          <div class="course-header shadow-purple">
+            <svg class="icon course-cat-icon"><use href="#icon-shield"></use></svg>
+            <span class="course-badge">Cyber Security</span>
+          </div>
+          <div class="course-body">
+            <h3>Cyber Security Fundamentals</h3>
+            <p>Understand encryption techniques, active directory models, TCP/IP headers, threats, and authentication frameworks.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 8 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Beginner</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Online</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Cyber Security Fundamentals">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Cyber Security Fundamentals">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="cyber-security">
+          <div class="course-header shadow-purple">
+            <svg class="icon course-cat-icon"><use href="#icon-shield"></use></svg>
+            <span class="course-badge">Cyber Security</span>
+          </div>
+          <div class="course-body">
+            <h3>Ethical Hacking Track</h3>
+            <p>Hands-on penetration testing. Find exposures, compile exploits, utilize Metasploit, and secure vulnerability paths.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 12 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Advanced</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Offline</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Ethical Hacking Track">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Ethical Hacking Track">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="cyber-security">
+          <div class="course-header shadow-purple">
+            <svg class="icon course-cat-icon"><use href="#icon-shield"></use></svg>
+            <span class="course-badge">Cyber Security</span>
+          </div>
+          <div class="course-body">
+            <h3>Network Security</h3>
+            <p>Configure hardware/software firewalls, intrusion detection architectures, VPN structures, and analyze network packets.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 8 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Intermediate</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Hybrid</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Network Security">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Network Security">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="cyber-security">
+          <div class="course-header shadow-purple">
+            <svg class="icon course-cat-icon"><use href="#icon-shield"></use></svg>
+            <span class="course-badge">Cyber Security</span>
+          </div>
+          <div class="course-body">
+            <h3>Digital Forensics</h3>
+            <p>Learn data recovery processes, registry analysis, memory dump analysis, and maintain evidence logs.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 10 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Advanced</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Offline</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Digital Forensics">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Digital Forensics">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-categories="cyber-security">
+          <div class="course-header shadow-purple">
+            <svg class="icon course-cat-icon"><use href="#icon-shield"></use></svg>
+            <span class="course-badge">Cyber Security</span>
+          </div>
+          <div class="course-body">
+            <h3>Web Application Security</h3>
+            <p>Analyze OWASP Top 10 vulnerabilities. Stop XSS, SQLi, and CSRF attacks by writing secure code patches.</p>
+            <div class="course-meta">
+              <span><svg class="icon"><use href="#icon-clock"></use></svg> 8 Weeks</span>
+              <span><svg class="icon"><use href="#icon-level"></use></svg> Intermediate</span>
+              <span><svg class="icon"><use href="#icon-mode"></use></svg> Hybrid</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn btn-secondary view-course-detail" data-course="Web Application Security">View Details</button>
+              <button class="btn btn-primary enroll-btn" data-course="Web Application Security">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose ENDZ (Features Grid) -->
+  <section class="why-section section-padding">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Our Edge</span>
+        <h2 class="section-title">Why Tech Aspiring Minds Choose ENDZ</h2>
+        <p class="section-desc centered">
+          We combine a practical software engineering workspace style with active developer guidance to unlock your capabilities.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-item reveal">
+          <div class="feature-header">
+            <div class="feature-num">01</div>
+            <h3>Practical Training</h3>
+          </div>
+          <p>Ditch traditional lectures. Learn through interactive environments, live-coded files, and debug sessions.</p>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-header">
+            <div class="feature-num">02</div>
+            <h3>Industry-Oriented Curriculum</h3>
+          </div>
+          <p>Our courses target frameworks and libraries currently in demand across top technology startup platforms.</p>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-header">
+            <div class="feature-num">03</div>
+            <h3>Expert Guidance</h3>
+          </div>
+          <p>Get active feedback, code review checklists, and tips directly from experienced developers.</p>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-header">
+            <div class="feature-num">04</div>
+            <h3>Real Projects</h3>
+          </div>
+          <p>Build actual functioning web layouts, AI predictions, and mobile apps instead of writing code in isolation.</p>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-header">
+            <div class="feature-num">05</div>
+            <h3>Career Focus</h3>
+          </div>
+          <p>Establish high-quality code repositories, craft tech portfolios, and prepare for interviews.</p>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-header">
+            <div class="feature-num">06</div>
+            <h3>Continuous Learning</h3>
+          </div>
+          <p>Gain methodologies to learn new APIs, debug exceptions, and read documentation dynamically as languages evolve.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Training Approach (Learn-by-Building Timeline) -->
+  <section class="training-section section-padding" id="training">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Learning Path</span>
+        <h2 class="section-title">Learn by Building</h2>
+        <p class="section-desc centered">
+          Our structured roadmap guides you from foundational coding theory to professional developer placement.
+        </p>
+      </div>
+
+      <div class="timeline-container">
+        <div class="timeline-line"></div>
+        
+        <div class="timeline-item reveal left">
+          <div class="timeline-dot">01</div>
+          <div class="timeline-content">
+            <h3>Learn</h3>
+            <p>Understand the fundamental syntax and concepts. Break down design patterns and algorithms under expert mentorship.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal right">
+          <div class="timeline-dot">02</div>
+          <div class="timeline-content">
+            <h3>Practice</h3>
+            <p>Solve targeted micro-problems, coding challenges, logic sandboxes, and interface exercises daily.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal left">
+          <div class="timeline-dot">03</div>
+          <div class="timeline-content">
+            <h3>Build</h3>
+            <p>Apply modules to construct functional full-scale web pages, neural datasets, and database APIs from scratch.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal right">
+          <div class="timeline-dot">04</div>
+          <div class="timeline-content">
+            <h3>Apply</h3>
+            <p>Tackle practical business problems. Integrate third-party client endpoints and optimize deployment servers.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal left">
+          <div class="timeline-dot">05</div>
+          <div class="timeline-content">
+            <h3>Showcase</h3>
+            <p>Assemble a premium GitHub portfolio, structure clean codebase commits, and write professional project documentation.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal right">
+          <div class="timeline-dot">06</div>
+          <div class="timeline-content">
+            <h3>Grow</h3>
+            <p>Engage in mock technical calls, structure resumes, and target internships, startup openings, or business client solutions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section (Portfolio Showcase) -->
+  <section class="projects-section section-padding" id="projects">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Showcase Portfolio</span>
+        <h2 class="section-title">Don't Just Learn. Build.</h2>
+        <p class="section-desc centered">
+          Explore real-world software applications built by our students. Check out the problem statements, tools utilized, and code deliverables.
+        </p>
+      </div>
+
+      <!-- Sample projects grid -->
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card reveal">
+          <div class="project-header">
+            <span class="project-tag">AI & ML (Sample Project)</span>
+            <h3>Neural Health Prognosis</h3>
+          </div>
+          <div class="project-body">
+            <p class="prob-statement"><strong>Problem:</strong> Early detection of cardiac anomalies from asynchronous multi-sensor wearable telemetry logs.</p>
+            <p class="skills-learned"><strong>Skills Learned:</strong> CNN architectures, time-series anomaly filtering, PyTorch deployments.</p>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>PyTorch</span>
+              <span>NumPy</span>
+              <span>FastAPI</span>
+            </div>
+            <button class="btn btn-secondary view-project-btn" data-project="Neural Health Prognosis">View Project</button>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal">
+          <div class="project-header">
+            <span class="project-tag">Web Application (Sample Project)</span>
+            <h3>Decentralized Kanban Dashboard</h3>
+          </div>
+          <div class="project-body">
+            <p class="prob-statement"><strong>Problem:</strong> Building a real-time collaborative workspace tracking dashboard with zero backend latency.</p>
+            <p class="skills-learned"><strong>Skills Learned:</strong> Live websockets, client-side caching state, layout transitions.</p>
+            <div class="tech-tags">
+              <span>React</span>
+              <span>Socket.io</span>
+              <span>Node.js</span>
+              <span>MongoDB</span>
+            </div>
+            <button class="btn btn-secondary view-project-btn" data-project="Decentralized Kanban Dashboard">View Project</button>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card reveal">
+          <div class="project-header">
+            <span class="project-tag">Mobile Application (Sample Project)</span>
+            <h3>EcoRoute Navigator</h3>
+          </div>
+          <div class="project-body">
+            <p class="prob-statement"><strong>Problem:</strong> Finding and rating fuel-efficient commute vectors utilizing local traffic signals & altitude variables.</p>
+            <p class="skills-learned"><strong>Skills Learned:</strong> GIS mapping integrations, state controllers, background thread tracking.</p>
+            <div class="tech-tags">
+              <span>Flutter</span>
+              <span>Dart</span>
+              <span>Mapbox API</span>
+              <span>Node.js</span>
+            </div>
+            <button class="btn btn-secondary view-project-btn" data-project="EcoRoute Navigator">View Project</button>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card reveal">
+          <div class="project-header">
+            <span class="project-tag">Automation (Sample Project)</span>
+            <h3>LogSentinel Guardian</h3>
+          </div>
+          <div class="project-body">
+            <p class="prob-statement"><strong>Problem:</strong> Live identification and filtering of SSH brute-force attempts across 200+ container instances.</p>
+            <p class="skills-learned"><strong>Skills Learned:</strong> Regex parser pipes, webhook alerting, Linux container sockets security.</p>
+            <div class="tech-tags">
+              <span>Bash</span>
+              <span>Python</span>
+              <span>Docker</span>
+              <span>Grafana</span>
+            </div>
+            <button class="btn btn-secondary view-project-btn" data-project="LogSentinel Guardian">View Project</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Career Development Section -->
+  <section class="career-section section-padding" id="career">
+    <div class="container grid-2 align-center">
+      <div class="career-content">
+        <span class="section-tag">Career Acceleration</span>
+        <h2 class="section-title">From Learning to Career</h2>
+        <p class="section-desc">
+          Building tech skills is only half the battle. Our dedicated career acceleration path ensures you are fully prepared to secure high-tier developer positions, internships, or launch freelance paths.
+        </p>
+        
+        <ul class="career-features-list">
+          <li>
+            <svg class="icon check-icon"><use href="#icon-check"></use></svg>
+            <div>
+              <h4>Technical Portfolio Building</h4>
+              <p>Host clean codebase structures on GitHub showcasing real problem-solving capabilities.</p>
+            </div>
+          </li>
+          <li>
+            <svg class="icon check-icon"><use href="#icon-check"></use></svg>
+            <div>
+              <h4>Coding Interview Training</h4>
+              <p>Simulate logic and algorithm whiteboard runs, complexity metrics, and data structure paths.</p>
+            </div>
+          </li>
+          <li>
+            <svg class="icon check-icon"><use href="#icon-check"></use></svg>
+            <div>
+              <h4>Resume & LinkedIn Optimization</h4>
+              <p>Align resume phrasing and profile tags to pass automated ATS filters and catch recruiters' attention.</p>
+            </div>
+          </li>
+          <li>
+            <svg class="icon check-icon"><use href="#icon-check"></use></svg>
+            <div>
+              <h4>Mock Technical & Behavioural Panels</h4>
+              <p>Practice communicating software design ideas and handling mock system challenges confidently.</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="career-cta-btn">
+          <a href="#contact" class="btn btn-primary start-journey-btn">Start Your Career Journey</a>
+        </div>
+      </div>
+
+      <div class="career-graphics-visual reveal">
+        <div class="career-flow-card">
+          <div class="flow-step">
+            <div class="step-num shadow-blue">1</div>
+            <div>
+              <h4>Portfolio Check</h4>
+              <p>3 projects deployment validated</p>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-num shadow-purple">2</div>
+            <div>
+              <h4>ATS Resume Clean</h4>
+              <p>Key tech-stack mappings optimized</p>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-num shadow-blue">3</div>
+            <div>
+              <h4>Mock Board Prep</h4>
+              <p>Passed logic and systems round checks</p>
+            </div>
+          </div>
+          <div class="flow-step success-step">
+            <div class="step-num shadow-green">✓</div>
+            <div>
+              <h4>Ready for Placements</h4>
+              <p>Partner tech startups connection active</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Software Solutions Section (B2B Solutions) -->
+  <section class="solutions-section section-padding" id="solutions">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Enterprise Services</span>
+        <h2 class="section-title">We Don't Just Teach Technology. We Build With It.</h2>
+        <p class="section-desc centered">
+          Along with technical training, ENDZ provides customized software solutions for businesses, startups, and organizations.
+        </p>
+      </div>
+
+      <div class="solutions-grid">
+        <div class="solution-card reveal">
+          <div class="card-icon-wrapper shadow-blue">
+            <svg class="icon"><use href="#icon-globe"></use></svg>
+          </div>
+          <h3>Website Development</h3>
+          <p>Responsive, lightning-fast business platforms, custom corporate portals, interactive SaaS dashboards, and conversion-optimized e-commerce sites.</p>
+          <ul class="solution-details">
+            <li>Modern frameworks (React/Node)</li>
+            <li>Custom CMS integration</li>
+            <li>SEO and speed optimized layouts</li>
+          </ul>
+        </div>
+
+        <div class="solution-card reveal">
+          <div class="card-icon-wrapper shadow-purple">
+            <svg class="icon"><use href="#icon-phone"></use></svg>
+          </div>
+          <h3>Mobile App Development</h3>
+          <p>Native or cross-platform applications designed for performance, sleek ergonomics, and seamless offline data caching.</p>
+          <ul class="solution-details">
+            <li>Android & iOS build paths</li>
+            <li>Flutter & React Native frameworks</li>
+            <li>App Store deployment pipelines</li>
+          </ul>
+        </div>
+
+        <div class="solution-card reveal">
+          <div class="card-icon-wrapper shadow-blue">
+            <svg class="icon"><use href="#icon-code"></use></svg>
+          </div>
+          <h3>Custom Software Solutions</h3>
+          <p>Custom administrative interfaces, CRM portals, task managers, and workflow automation pipes optimized for your workflows.</p>
+          <ul class="solution-details">
+            <li>Cloud database architecture</li>
+            <li>Secure corporate login credentials</li>
+            <li>Legacy system integrations</li>
+          </ul>
+        </div>
+
+        <div class="solution-card reveal">
+          <div class="card-icon-wrapper shadow-purple">
+            <svg class="icon"><use href="#icon-brain"></use></svg>
+          </div>
+          <h3>AI & Innovative Solutions</h3>
+          <p>Integrate intelligence. Implement natural language query models, predictive dashboards, image sorting pipes, and agent scripts.</p>
+          <ul class="solution-details">
+            <li>LLM prompt engineering</li>
+            <li>Data extraction pipelines</li>
+            <li>Machine learning models</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="solutions-footer-cta text-center reveal">
+        <button class="btn btn-primary discuss-project-btn">Build Your Solution With ENDZ <svg class="icon"><use href="#icon-arrow-right"></use></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Audiences Sections: For Students & For Businesses -->
+  <section class="audience-section section-padding">
+    <div class="container grid-2 gap-4">
+      <div class="audience-card student-bg reveal">
+        <div class="card-glow"></div>
+        <h3>For Students</h3>
+        <h2>Start Your Technology Journey</h2>
+        <p>Whether you are a college student, fresh graduate, or professional transitioning into tech, ENDZ gives you the workspace, mentors, and structure to succeed.</p>
+        <a href="#courses" class="btn btn-secondary white-border">Find Your Course</a>
+      </div>
+
+      <div class="audience-card business-bg reveal">
+        <div class="card-glow"></div>
+        <h3>For Businesses</h3>
+        <h2>Technology Solutions for Your Business</h2>
+        <p>Accelerate your operations. Connect with our technology team to design, build, and deploy custom web systems, mobile apps, and automated workflows.</p>
+        <button class="btn btn-primary discuss-project-btn">Discuss Your Project</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials-section section-padding" id="testimonials">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">What Our Learners Say</h2>
+        <p class="section-desc centered">
+          Discover how ENDZ is helping aspiring developers build practical careers in software engineering.
+        </p>
+      </div>
+
+      <!-- Testimonials Slider -->
+      <div class="testimonials-slider-container">
+        <div class="testimonials-track" id="testimonials-track">
+          
+          <div class="testimonial-slide">
+            <div class="stars">
+              <svg class="icon star-icon"><use href="#icon-star"></use></svg>
+              <svg class="icon star-icon"><use href="#icon-star"></use></svg>
+              <svg class="icon star-icon"><use href="#icon-star"></use></svg>
+              <svg class="icon star-icon"><use href="#icon-star"></use></svg>
+              <svg class="icon star-icon"><use href="#icon-star"></use></svg>
+            </div>
+            <p class="feedback">"The practical coding approach changed how I learn. We didn't just read books; we built a responsive dashboard from scratch. The code feedback from the mentors was outstanding."</p>
+            <div class="student-info">
+              <span class="name">Student Placeholder A</span>
+              <span class="course-name">React SPA Framework</span>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <div class="stars">
+              <svg class="icon star-icon"><use href="#icon-star"></use></svg>
+              <svg class="icon star-icon"><use href="#icon-star"></use></svg>
+              <svg class="icon star-icon"><use href="#icon-star"></use></svg>
+              <svg class="icon star-icon"><use href="#icon-star"></use></svg>
+              <svg class="icon star-icon"><use href="#icon-star"></use></svg>
+            </div>
+            <p class="feedback">"I joined the AI course knowing simple scripting. By week 8, I had trained convolutional neural networks and built a vector storage engine. Highly recommended for career switchers."</p>
+            <div class="student-info">
+              <span class="name">Student Placeholder B</span>
+              <span class="course-name">Generative AI & LLMs</span>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <div class="stars">
+              <svg class="icon star-icon"><use href="#icon-star"></use></svg>
+              <svg class="icon star-icon"><use href="#icon-star"></use></svg>
+              <svg class="icon star-icon"><use href="#icon-star"></use></svg>
+              <svg class="icon star-icon"><use href="#icon-star"></use></svg>
+              <svg class="icon star-icon"><use href="#icon-star"></use></svg>
+            </div>
+            <p class="feedback">"Excellent structure! The mock interview practice was identical to my eventual technical interview rounds. Transitioning from student to intern was incredibly smooth."</p>
+            <div class="student-info">
+              <span class="name">Student Placeholder C</span>
+              <span class="course-name">Data Structures & Algorithms</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Controls -->
+        <div class="slider-controls">
+          <button class="slider-btn prev-btn" id="prev-test" aria-label="Previous Testimonial">
+            <svg class="icon rotate-180"><use href="#icon-arrow-right"></use></svg>
+          </button>
+          <div class="slider-dots" id="slider-dots">
+            <!-- Loaded dynamically in app.js -->
+          </div>
+          <button class="slider-btn next-btn" id="next-test" aria-label="Next Testimonial">
+            <svg class="icon"><use href="#icon-arrow-right"></use></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section (Accordion) -->
+  <section class="faq-section section-padding">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">FAQ</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-desc centered">
+          Get answers to common queries regarding ENDZ courses, training methods, policies, and solutions.
+        </p>
+      </div>
+
+      <div class="faq-accordion-list">
+        
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Who can join ENDZ courses?</span>
+            <svg class="icon chevron-icon"><use href="#icon-chevron"></use></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Our programs are open to college students, fresh graduates, aspiring developer professionals, and career switchers looking to build verified, industry-ready technology skills. We start from coding foundations up to complex deployments.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Are the courses beginner-friendly?</span>
+            <svg class="icon chevron-icon"><use href="#icon-chevron"></use></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. We have dedicated beginner tracks (such as Programming Fundamentals and SQL) which assume zero background. Advanced tracks like Deep Learning and Advanced DSA require basic knowledge, which can also be built through our preparatory modules.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Are practical projects included?</span>
+            <svg class="icon chevron-icon"><use href="#icon-chevron"></use></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely. Project-based learning is the core of our pedagogy. Each course has multiple project milestones, guiding you to design and launch real applications that you can host and showcase to recruiters on GitHub.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do you provide online training?</span>
+            <svg class="icon chevron-icon"><use href="#icon-chevron"></use></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. Our online training packages include live code walkthroughs, recorded backups, sandbox modules, and active chat assistance channels so remote learners receive identical feedback.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do you provide offline training?</span>
+            <svg class="icon chevron-icon"><use href="#icon-chevron"></use></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. We host classroom batches at our modern training center. Offline classrooms facilitate peer-to-peer coding sessions, whiteboard design discussions, and real-time guidance.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do you provide certificates?</span>
+            <svg class="icon chevron-icon"><use href="#icon-chevron"></use></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, all graduates receive an ENDZ Course Completion Certificate verifying their participation, key tech stacks covered, and final portfolio project approvals.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do you provide placement or career assistance?</span>
+            <svg class="icon chevron-icon"><use href="#icon-chevron"></use></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, our Career Acceleration model includes ATS resume formatting, portfolio reviews, technical mock interviews, and connecting qualified graduates directly to our network of startup and partner recruiters.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can businesses approach ENDZ for software development?</span>
+            <svg class="icon chevron-icon"><use href="#icon-chevron"></use></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, ENDZ operates a dedicated software division. We provide businesses with customized website development, e-commerce applications, mobile builds (Android/iOS), custom dashboards, and AI pipeline integrations.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How can I enroll?</span>
+            <svg class="icon chevron-icon"><use href="#icon-chevron"></use></svg>
+          </button>
+          <div class="faq-answer">
+            <p>You can fill out the enquiry form at the bottom of the page or click "Enroll Now" to open our modal form. Our coordinator will schedule a quick counseling call to align on your preferred course, batch timing, and mode.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section (Enquiry & Location) -->
+  <section class="contact-section section-padding" id="contact">
+    <div class="container grid-2">
+      
+      <!-- Contact Info Details -->
+      <div class="contact-info-panel">
+        <span class="section-tag">Get in Touch</span>
+        <h2 class="section-title">Ready to Start Learning?</h2>
+        <p class="section-desc">
+          Take the next step toward building your technology skills or custom software solutions. Get in touch with our team today.
+        </p>
+
+        <div class="contact-details-list">
+          <div class="contact-detail-item">
+            <div class="icon-circle shadow-blue"><svg class="icon"><use href="#icon-phone-call"></use></svg></div>
+            <div>
+              <span>Call Us</span>
+              <p>+1 (555) 019-9000 (Placeholder)</p>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="icon-circle shadow-purple"><svg class="icon"><use href="#icon-mail"></use></svg></div>
+            <div>
+              <span>Email Us</span>
+              <p>info@endz.co (Placeholder)</p>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="icon-circle shadow-blue"><svg class="icon"><use href="#icon-map-pin"></use></svg></div>
+            <div>
+              <span>Visit Campus</span>
+              <p>404 Tech Tower, Silicon Avenue, Innovation Zone (Placeholder)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Maps Frame Placeholder (A clean CSS styled vector/iframe mapping) -->
+        <div class="map-placeholder">
+          <div class="map-overlay">
+            <svg class="icon map-pin-glow"><use href="#icon-map-pin"></use></svg>
+            <p>Google Maps Location Frame</p>
+            <span>Click to interact</span>
+          </div>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.9537353153403!3d-37.813627979751735!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d4c2b34f555%3A0x44863a6f12d8a57e!2sSilicon%20Valley!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+          </iframe>
+        </div>
+
+        <div class="social-channels">
+          <h4>Follow Our Journey</h4>
+          <div class="social-icons">
+            <a href="#" class="social-icon" aria-label="WhatsApp"><svg class="icon"><use href="#icon-whatsapp"></use></svg></a>
+            <a href="#" class="social-icon" aria-label="LinkedIn"><svg class="icon"><use href="#icon-linkedin"></use></svg></a>
+            <a href="#" class="social-icon" aria-label="Instagram"><svg class="icon"><use href="#icon-instagram"></use></svg></a>
+            <a href="#" class="social-icon" aria-label="YouTube"><svg class="icon"><use href="#icon-youtube"></use></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form-panel">
+        <h3 class="form-title">Send a Quick Enquiry</h3>
+        <form class="enquiry-form" id="main-enquiry-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="form-name">Full Name *</label>
+              <input type="text" id="form-name" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="form-email">Email Address *</label>
+              <input type="email" id="form-email" placeholder="john@example.com" required>
+            </div>
+          </div>
+          
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="form-phone">Phone Number *</label>
+              <input type="tel" id="form-phone" placeholder="+1 (555) 000-0000" required>
+            </div>
+            <div class="form-group">
+              <label for="form-interest">I am interested in... *</label>
+              <select id="form-interest" required>
+                <option value="" disabled selected>Select an option</option>
+                <option value="programming-course">Programming Course Batch</option>
+                <option value="ai-ml-course">AI & Machine Learning Batch</option>
+                <option value="data-analytics-course">Data & Analytics Batch</option>
+                <option value="web-dev-course">Web Development Batch</option>
+                <option value="mobile-dev-course">Mobile Development Batch</option>
+                <option value="cyber-security-course">Cyber Security Batch</option>
+                <option value="b2b-software">B2B Website/App Custom Solution</option>
+                <option value="general-query">General Query / Career Advice</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="form-profession">Education / Profession *</label>
+              <input type="text" id="form-profession" placeholder="College Student, Graduate, Software Engineer" required>
+            </div>
+            <div class="form-group">
+              <label for="form-mode">Preferred Training Mode *</label>
+              <select id="form-mode" required>
+                <option value="" disabled selected>Select training mode</option>
+                <option value="offline">Offline Batches (Campus)</option>
+                <option value="online">Online Interactive Sessions</option>
+                <option value="hybrid">Hybrid Mode</option>
+                <option value="not-applicable">Not Applicable (B2B Solution Query)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="form-message">Enquiry Message</label>
+            <textarea id="form-message" rows="4" placeholder="Let us know your learning goals, current tech stack, or outline your software requirements..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full-width">Submit Enquiry</button>
+        </form>
+        
+        <!-- Form Success Overlay -->
+        <div class="form-success-container" id="form-success-overlay">
+          <div class="success-content">
+            <div class="success-icon">✓</div>
+            <h3>Enquiry Submitted Successfully!</h3>
+            <p>Thank you for connecting with ENDZ. Our academic counsellor / technical lead will get back to you within 24 hours.</p>
+            <button class="btn btn-secondary" id="reset-form-btn">Submit another enquiry</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-text">ENDZ</span>
+        </a>
+        <p class="brand-phrase">Empowering learners with industry-ready technology skills and helping businesses transform ideas into digital solutions.</p>
+        <span class="brand-statement">"Learn. Build. Innovate."</span>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Academy Links</h4>
+        <ul>
+          <li><a href="#courses">Courses Catalogue</a></li>
+          <li><a href="#training">Training Approach</a></li>
+          <li><a href="#projects">Student Projects</a></li>
+          <li><a href="#career">Career Acceleration</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Solutions Division</h4>
+        <ul>
+          <li><a href="#solutions">Web Development</a></li>
+          <li><a href="#solutions">Mobile Applications</a></li>
+          <li><a href="#solutions">Custom Software</a></li>
+          <li><a href="#solutions">AI Integrations</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Join Our Newsletter</h4>
+        <p>Get tips on technology stacks, coding tutorials, and new course announcements.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit" class="btn btn-primary btn-small">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 ENDZ. All rights reserved. | Training &amp; Digital Solutions Academy.</p>
+      <div class="bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Interface (Unified Enrollment/Enquiry Modal) -->
+  <div class="modal-overlay-container" id="global-modal">
+    <div class="modal-box">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close modal">&times;</button>
+      <h3 class="modal-title" id="modal-title-text">Course Enrollment</h3>
+      <p class="modal-subtitle" id="modal-subtitle-text">Please fill out this form. We will contact you to confirm registration.</p>
+      
+      <form class="modal-form" id="modal-enquiry-form">
+        <input type="hidden" id="modal-target-value" value="">
+        
+        <div class="form-group">
+          <label for="modal-name">Full Name *</label>
+          <input type="text" id="modal-name" required placeholder="John Doe">
+        </div>
+        
+        <div class="form-group">
+          <label for="modal-email">Email Address *</label>
+          <input type="email" id="modal-email" required placeholder="john@example.com">
+        </div>
+        
+        <div class="form-group">
+          <label for="modal-phone">Phone Number *</label>
+          <input type="tel" id="modal-phone" required placeholder="+1 (555) 000-0000">
+        </div>
+        
+        <div class="form-group" id="modal-mode-group">
+          <label for="modal-mode">Preferred Training Mode *</label>
+          <select id="modal-mode">
+            <option value="offline">Offline Batches (Campus)</option>
+            <option value="online">Online Interactive Sessions</option>
+            <option value="hybrid" selected>Hybrid Mode</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="modal-notes" id="modal-notes-label">Additional notes / goals</label>
+          <textarea id="modal-notes" rows="3" placeholder="Tell us about your learning objectives or software scope..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full-width" id="modal-submit-btn">Confirm Enquiry</button>
+      </form>
+      
+      <!-- Modal Success Overlay -->
+      <div class="modal-success-screen" id="modal-success-screen">
+        <div class="success-content">
+          <div class="success-icon">✓</div>
+          <h3>Enquiry Received!</h3>
+          <p>Thank you! Our coordinators will contact you shortly to coordinate details regarding <span id="modal-success-target" style="color: var(--accent-blue); font-weight:600;"></span>.</p>
+          <button class="btn btn-primary" id="modal-success-close-btn">Close Window</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dynamic Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
