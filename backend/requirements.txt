@@ -1,0 +1,29 @@
+
+# ==============================
+# Web Framework
+# ==============================
+fastapi
+uvicorn[standard]
+
+# ==============================
+# Database - Neon PostgreSQL
+# ==============================
+sqlalchemy
+psycopg[binary]
+
+# ==============================
+# Environment & Configuration
+# ==============================
+python-dotenv
+pydantic-settings
+
+# ==============================
+# HTTP Client
+# ==============================
+httpx
+
+# ==============================
+# Testing
+# ==============================
+pytest
+pytest-asyncio
